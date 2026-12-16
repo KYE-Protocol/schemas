@@ -102,6 +102,10 @@
           "type": "string"
         },
         "resource_id": {
+          "kye_conformance_gap": {
+            "reason": "3 of 4 distinct example value(s) for `resource_id` are not KYE ids (e.g. `batch_789`, `basket_789`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "entity_class": {

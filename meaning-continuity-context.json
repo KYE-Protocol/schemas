@@ -34,9 +34,17 @@
       "pattern": "^kye:proposed-action:"
     },
     "actor_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "2 of 24 distinct example value(s) for `actor_entity_id` are not KYE ids (e.g. `actor_entity-2026-08-0417`, `actor_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "principal_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 19 distinct example value(s) for `principal_entity_id` are not KYE ids (e.g. `principal_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "original_meaning": {
@@ -61,6 +69,10 @@
           }
         },
         "meaning_owner_entity_id": {
+          "kye_conformance_gap": {
+            "reason": "Every example value for `meaning_owner_entity_id` (1 distinct) is a KYE id of the single class `entity`; the constraint becomes a reference to the generated id definition for that class once the identifier-kind vocabulary exists.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "entity_class": {
@@ -78,6 +90,10 @@
       "additionalProperties": false,
       "properties": {
         "interpreted_by_entity_id": {
+          "kye_conformance_gap": {
+            "reason": "Every example value for `interpreted_by_entity_id` (1 distinct) is a KYE id of the single class `entity`; the constraint becomes a reference to the generated id definition for that class once the identifier-kind vocabulary exists.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "interpreted_summary": {

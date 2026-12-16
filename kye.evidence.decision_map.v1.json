@@ -49,6 +49,10 @@
         ],
         "properties": {
           "id": {
+            "kye_conformance_gap": {
+              "reason": "400 of 757 distinct example value(s) for `id` are not KYE ids (e.g. `ob.acme.bsa.state_examiner_report`, `ob.smv.guard_enforcement`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+              "declared_at": "2026-12-15"
+            },
             "type": "string",
             "description": "Locally-unique node identifier within this map."
           },
@@ -124,6 +128,10 @@
       }
     },
     "output_node_id": {
+      "kye_conformance_gap": {
+        "reason": "2 of 2 distinct example value(s) for `output_node_id` are not KYE ids (e.g. `out.decision`, `n_revocation`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string",
       "description": "Id of the single 'output' node that carries the final decision."
     },

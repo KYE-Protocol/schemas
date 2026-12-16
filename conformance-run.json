@@ -25,6 +25,10 @@
       "pattern": "^kye:conformance-run:.+"
     },
     "implementation_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 2 distinct example value(s) for `implementation_id` are not KYE ids (e.g. `implementation_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "implementation_name": {
@@ -99,6 +103,10 @@
         "additionalProperties": false,
         "properties": {
           "finding_id": {
+            "kye_conformance_gap": {
+              "reason": "1 of 9 distinct example value(s) for `finding_id` are not KYE ids (e.g. `finding_001`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+              "declared_at": "2026-12-15"
+            },
             "type": "string"
           },
           "severity": {

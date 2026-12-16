@@ -60,6 +60,10 @@
         "additionalProperties": false,
         "properties": {
           "node_id": {
+            "kye_conformance_gap": {
+              "reason": "9 of 14 distinct example value(s) for `node_id` are not KYE ids (e.g. `n1`, `n2`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+              "declared_at": "2026-12-15"
+            },
             "type": "string"
           },
           "node_type": {

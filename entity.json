@@ -97,6 +97,10 @@
       "additionalProperties": false,
       "properties": {
         "agent_runtime_id": {
+          "kye_conformance_gap": {
+            "reason": "1 of 1 distinct example value(s) for `agent_runtime_id` are not KYE ids (e.g. `runtime-finance-prod-001`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "autonomy_mode": {

@@ -37,9 +37,17 @@
       ]
     },
     "requested_by_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "Every example value for `requested_by_entity_id` (1 distinct) is a KYE id of the single class `user`; the constraint becomes a reference to the generated id definition for that class once the identifier-kind vocabulary exists.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "tenant_id": {
+      "kye_conformance_gap": {
+        "reason": "4 of 41 distinct example value(s) for `tenant_id` are not KYE ids (e.g. `tenant-2026-08-0417`, `tenant_acme`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "purpose": {

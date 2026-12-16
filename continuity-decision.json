@@ -25,6 +25,10 @@
       "pattern": "^kye:decision:[A-Za-z0-9_][A-Za-z0-9._:/-]*$"
     },
     "continuity_id": {
+      "kye_conformance_gap": {
+        "reason": "Every example value for `continuity_id` (1 distinct) is a KYE id of the single class `continuity`; the constraint becomes a reference to the generated id definition for that class once the identifier-kind vocabulary exists.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "decision": {
@@ -42,12 +46,24 @@
       "type": "string"
     },
     "actor_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "2 of 24 distinct example value(s) for `actor_entity_id` are not KYE ids (e.g. `actor_entity-2026-08-0417`, `actor_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "principal_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 19 distinct example value(s) for `principal_entity_id` are not KYE ids (e.g. `principal_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "capability_id": {
+      "kye_conformance_gap": {
+        "reason": "11 of 21 distinct example value(s) for `capability_id` are not KYE ids (e.g. `schema-validation`, `id-format-conformance`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "checked_dimensions": {
@@ -156,6 +172,10 @@
       }
     },
     "decision_map_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 3 distinct example value(s) for `decision_map_id` are not KYE ids (e.g. `decision_map_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "evidence_pack_ref": {

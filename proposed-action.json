@@ -42,12 +42,24 @@
           ]
         },
         "source_entity_id": {
+          "kye_conformance_gap": {
+            "reason": "1 of 3 distinct example value(s) for `source_entity_id` are not KYE ids (e.g. `source_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "principal_entity_id": {
+          "kye_conformance_gap": {
+            "reason": "1 of 19 distinct example value(s) for `principal_entity_id` are not KYE ids (e.g. `principal_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "accountable_entity_id": {
+          "kye_conformance_gap": {
+            "reason": "Every example value for `accountable_entity_id` (1 distinct) is a KYE id of the single class `org`; the constraint becomes a reference to the generated id definition for that class once the identifier-kind vocabulary exists.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "entity_class": {
@@ -76,6 +88,10 @@
           "type": "string"
         },
         "resource_id": {
+          "kye_conformance_gap": {
+            "reason": "3 of 4 distinct example value(s) for `resource_id` are not KYE ids (e.g. `batch_789`, `basket_789`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "payload_hash": {

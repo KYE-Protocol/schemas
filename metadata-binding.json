@@ -80,15 +80,31 @@
           "additionalProperties": false,
           "properties": {
             "business_owner_entity_id": {
+              "kye_conformance_gap": {
+                "reason": "Every example value for `business_owner_entity_id` (1 distinct) is a KYE id of the single class `user`; the constraint becomes a reference to the generated id definition for that class once the identifier-kind vocabulary exists.",
+                "declared_at": "2026-12-15"
+              },
               "type": "string"
             },
             "technical_owner_entity_id": {
+              "kye_conformance_gap": {
+                "reason": "Every example value for `technical_owner_entity_id` (1 distinct) is a KYE id of the single class `user`; the constraint becomes a reference to the generated id definition for that class once the identifier-kind vocabulary exists.",
+                "declared_at": "2026-12-15"
+              },
               "type": "string"
             },
             "controller_entity_id": {
+              "kye_conformance_gap": {
+                "reason": "1 of 4 distinct example value(s) for `controller_entity_id` are not KYE ids (e.g. `controller_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+                "declared_at": "2026-12-15"
+              },
               "type": "string"
             },
             "maintainer_entity_id": {
+              "kye_conformance_gap": {
+                "reason": "Every example value for `maintainer_entity_id` (1 distinct) is a KYE id of the single class `team`; the constraint becomes a reference to the generated id definition for that class once the identifier-kind vocabulary exists.",
+                "declared_at": "2026-12-15"
+              },
               "type": "string"
             },
             "entity_class": {

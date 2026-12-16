@@ -62,6 +62,10 @@
         "additionalProperties": false,
         "properties": {
           "step_id": {
+            "kye_conformance_gap": {
+              "reason": "22 of 22 distinct example value(s) for `step_id` are not KYE ids (e.g. `register-tenant-entity`, `bootstrap-authority-graph`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+              "declared_at": "2026-12-15"
+            },
             "type": "string"
           },
           "action": {
@@ -130,6 +134,10 @@
           ]
         },
         "archive_signature_key_id": {
+          "kye_conformance_gap": {
+            "reason": "Every example value for `archive_signature_key_id` (1 distinct) is a KYE id of the single class `key`; the constraint becomes a reference to the generated id definition for that class once the identifier-kind vocabulary exists.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "entity_class": {
@@ -151,6 +159,10 @@
           "format": "date-time"
         },
         "verified_by_entity_id": {
+          "kye_conformance_gap": {
+            "reason": "Example values for `verified_by_entity_id` span 2 KYE id classes (`org`, `prin`); the field needs a declared union of classes from the identifier-kind vocabulary before it can be constrained.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "verification_evidence_ref": {

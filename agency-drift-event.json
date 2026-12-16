@@ -25,6 +25,10 @@
       "pattern": "^kye:drift:"
     },
     "continuity_id": {
+      "kye_conformance_gap": {
+        "reason": "Every example value for `continuity_id` (1 distinct) is a KYE id of the single class `continuity`; the constraint becomes a reference to the generated id definition for that class once the identifier-kind vocabulary exists.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "drift_type": {
@@ -54,9 +58,17 @@
       "format": "date-time"
     },
     "actor_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "2 of 24 distinct example value(s) for `actor_entity_id` are not KYE ids (e.g. `actor_entity-2026-08-0417`, `actor_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "principal_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 19 distinct example value(s) for `principal_entity_id` are not KYE ids (e.g. `principal_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "description": {

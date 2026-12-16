@@ -46,9 +46,17 @@
             "pattern": "^kye:handoff:"
           },
           "from_entity_id": {
+            "kye_conformance_gap": {
+              "reason": "Example values for `from_entity_id` span 2 KYE id classes (`entity`, `org`); the field needs a declared union of classes from the identifier-kind vocabulary before it can be constrained.",
+              "declared_at": "2026-12-15"
+            },
             "type": "string"
           },
           "to_entity_id": {
+            "kye_conformance_gap": {
+              "reason": "Example values for `to_entity_id` span 3 KYE id classes (`entity`, `org`, `tool`); the field needs a declared union of classes from the identifier-kind vocabulary before it can be constrained.",
+              "declared_at": "2026-12-15"
+            },
             "type": "string"
           },
           "handoff_type": {

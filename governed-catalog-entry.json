@@ -26,6 +26,10 @@
       "pattern": "^kye:catalog:"
     },
     "entity_id": {
+      "kye_conformance_gap": {
+        "reason": "2 of 34 distinct example value(s) for `entity_id` are not KYE ids (e.g. `entity-2026-08-0417`, `entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "entry_type": {
@@ -46,6 +50,10 @@
       "type": "string"
     },
     "owner_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 10 distinct example value(s) for `owner_entity_id` are not KYE ids (e.g. `owner_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "purpose": {

@@ -59,6 +59,10 @@
             ]
           },
           "policy_id": {
+            "kye_conformance_gap": {
+              "reason": "1 of 10 distinct example value(s) for `policy_id` are not KYE ids (e.g. `policy_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+              "declared_at": "2026-12-15"
+            },
             "type": "string"
           },
           "reason_code": {

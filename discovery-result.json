@@ -8,7 +8,7 @@
   "additionalProperties": false,
   "properties": {
     "schema_version": { "type": "string", "const": "kye.discovery_result.v1" },
-    "query_id": { "type": "string" },
+    "query_id": { "kye_conformance_gap": {"reason": "1 of 4 distinct example value(s) for `query_id` are not KYE ids (e.g. `query_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.", "declared_at": "2026-12-15"}, "type": "string" },
     "result_id": { "type": "string", "pattern": "^kye:discovery-result:" },
     "decision": { "enum": ["allow", "allow_with_constraints", "partial", "deny"] },
     "reason_code": { "type": "string" },
@@ -26,7 +26,7 @@
     },
     "result_count": { "type": "integer", "minimum": 0 },
     "masked": { "type": "boolean" },
-    "audit_event_id": { "type": "string" },
+    "audit_event_id": { "kye_conformance_gap": {"reason": "1 of 8 distinct example value(s) for `audit_event_id` are not KYE ids (e.g. `audit_event_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.", "declared_at": "2026-12-15"}, "type": "string" },
     "generated_at": { "type": "string", "format": "date-time" }
   }
 }

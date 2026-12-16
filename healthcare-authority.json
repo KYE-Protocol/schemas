@@ -19,6 +19,10 @@
       "type": "string"
     },
     "request_id": {
+      "kye_conformance_gap": {
+        "reason": "24 of 35 distinct example value(s) for `request_id` are not KYE ids (e.g. `req-gui-approvals-042`, `req-01HXY7Q8CAPABILITY00INVOCATION0001`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "decision": {
@@ -41,6 +45,10 @@
       "type": "string"
     },
     "actor_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "2 of 24 distinct example value(s) for `actor_entity_id` are not KYE ids (e.g. `actor_entity-2026-08-0417`, `actor_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "actor_role": {
@@ -58,6 +66,10 @@
       ]
     },
     "principal_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 19 distinct example value(s) for `principal_entity_id` are not KYE ids (e.g. `principal_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string",
       "description": "Patient or covered-entity reference; opaque KYE URN."
     },
@@ -102,6 +114,10 @@
       "additionalProperties": false,
       "properties": {
         "consent_id": {
+          "kye_conformance_gap": {
+            "reason": "1 of 3 distinct example value(s) for `consent_id` are not KYE ids (e.g. `consent_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "consent_type": {
@@ -132,6 +148,10 @@
       "additionalProperties": false,
       "properties": {
         "break_glass_grant_id": {
+          "kye_conformance_gap": {
+            "reason": "No example under public/examples carries a `break_glass_grant_id` value, so no identifier class is evidenced for this field; its identifier kind is undecided until the identifier-kind vocabulary types it.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "category": {
