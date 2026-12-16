@@ -24,24 +24,48 @@
       "pattern": "^kye:continuity:"
     },
     "request_id": {
+      "kye_conformance_gap": {
+        "reason": "24 of 35 distinct example value(s) for `request_id` are not KYE ids (e.g. `req-gui-approvals-042`, `req-01HXY7Q8CAPABILITY00INVOCATION0001`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "correlation_id": {
+      "kye_conformance_gap": {
+        "reason": "3 of 6 distinct example value(s) for `correlation_id` are not KYE ids (e.g. `cor_01JYCOR`, `9b7a3d8c-4e1f-4b0a-8c5d-2e6f7a8b9c10`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "actor_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "2 of 24 distinct example value(s) for `actor_entity_id` are not KYE ids (e.g. `actor_entity-2026-08-0417`, `actor_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "principal_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 19 distinct example value(s) for `principal_entity_id` are not KYE ids (e.g. `principal_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "acting_on_behalf_of": {
       "type": "string"
     },
     "capability_id": {
+      "kye_conformance_gap": {
+        "reason": "11 of 21 distinct example value(s) for `capability_id` are not KYE ids (e.g. `schema-validation`, `id-format-conformance`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "authority_grant_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 3 distinct example value(s) for `authority_grant_id` are not KYE ids (e.g. `authority_grant_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "original_intent": {
@@ -56,6 +80,10 @@
       "additionalProperties": false,
       "properties": {
         "intent_id": {
+          "kye_conformance_gap": {
+            "reason": "Example values for `intent_id` span 2 KYE id classes (`intent`, `payment-intent`); the field needs a declared union of classes from the identifier-kind vocabulary before it can be constrained.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "intent_type": {
@@ -241,6 +269,10 @@
           "type": "string"
         },
         "merchant_id": {
+          "kye_conformance_gap": {
+            "reason": "2 of 3 distinct example value(s) for `merchant_id` are not KYE ids (e.g. `merchant:example_retailer`, `merchant_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "basket_hash": {
@@ -311,6 +343,10 @@
       }
     },
     "decision_map_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 3 distinct example value(s) for `decision_map_id` are not KYE ids (e.g. `decision_map_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "evidence_pack_ref": {

@@ -41,6 +41,10 @@
       "type": "string"
     },
     "organisation_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 2 distinct example value(s) for `organisation_entity_id` are not KYE ids (e.g. `organisation_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "certification_id": {

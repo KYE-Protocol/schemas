@@ -23,15 +23,27 @@
       "pattern": "^kye:authority-path:"
     },
     "actor_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "2 of 24 distinct example value(s) for `actor_entity_id` are not KYE ids (e.g. `actor_entity-2026-08-0417`, `actor_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "principal_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 19 distinct example value(s) for `principal_entity_id` are not KYE ids (e.g. `principal_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "requested_action": {
       "type": "string"
     },
     "capability_id": {
+      "kye_conformance_gap": {
+        "reason": "11 of 21 distinct example value(s) for `capability_id` are not KYE ids (e.g. `schema-validation`, `id-format-conformance`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "path": {

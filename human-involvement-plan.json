@@ -85,6 +85,10 @@
         "additionalProperties": false,
         "properties": {
           "point_id": {
+            "kye_conformance_gap": {
+              "reason": "3 of 3 distinct example value(s) for `point_id` are not KYE ids (e.g. `design_review`, `pre_commit_payment_review`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+              "declared_at": "2026-12-15"
+            },
             "type": "string"
           },
           "stage": {

@@ -99,6 +99,10 @@
         ],
         "properties": {
           "id": {
+            "kye_conformance_gap": {
+              "reason": "400 of 757 distinct example value(s) for `id` are not KYE ids (e.g. `ob.acme.bsa.state_examiner_report`, `ob.smv.guard_enforcement`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+              "declared_at": "2026-12-15"
+            },
             "type": "string",
             "description": "Locally-unique signal identifier inside the pack."
           },

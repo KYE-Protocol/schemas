@@ -102,6 +102,10 @@
       "description": "Wave-ErrorsEnvelope: coarse-grained grouping used by SDKs to choose a throw class, by dashboards to colour-code, and by SLO scoring. MUST agree with the row in internal for this reason_code."
     },
     "request_id": {
+      "kye_conformance_gap": {
+        "reason": "24 of 35 distinct example value(s) for `request_id` are not KYE ids (e.g. `req-gui-approvals-042`, `req-01HXY7Q8CAPABILITY00INVOCATION0001`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string",
       "minLength": 1,
       "description": "Wave-ErrorsEnvelope: server-assigned correlation ID for this single HTTP request. Mirrors the `x-kye-request-id` response header. Distinct from `correlation_id` (which scopes a multi-request trace)."
@@ -112,6 +116,10 @@
       "description": "Wave-ErrorsEnvelope: ISO-8601 UTC instant when the server produced the error. Helps SDK retry/backoff math and correlates with §35 Streaming Logs."
     },
     "trace_id": {
+      "kye_conformance_gap": {
+        "reason": "2 of 2 distinct example value(s) for `trace_id` are not KYE ids (e.g. `0af7651916cd43dd8448eb211c80319c`, `1bf7e63da16ce41bd9559fd322c81399`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string",
       "description": "Wave-ErrorsEnvelope: W3C trace-context trace_id (32 lowercase hex) for distributed-trace correlation across Cloudflare → Workers → D1 / R2 / Vectorize spans."
     },

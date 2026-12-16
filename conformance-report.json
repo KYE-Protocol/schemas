@@ -102,6 +102,10 @@
         "additionalProperties": false,
         "properties": {
           "fixture_id": {
+            "kye_conformance_gap": {
+              "reason": "3 of 4 distinct example value(s) for `fixture_id` are not KYE ids (e.g. `registration/01`, `stop-cascade/01`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+              "declared_at": "2026-12-15"
+            },
             "type": "string"
           },
           "name": {

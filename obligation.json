@@ -39,9 +39,17 @@
       ]
     },
     "owed_by_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "Every example value for `owed_by_entity_id` (1 distinct) is a KYE id of the single class `agent`; the constraint becomes a reference to the generated id definition for that class once the identifier-kind vocabulary exists.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "owed_to_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "Every example value for `owed_to_entity_id` (1 distinct) is a KYE id of the single class `org`; the constraint becomes a reference to the generated id definition for that class once the identifier-kind vocabulary exists.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "trigger_event": {

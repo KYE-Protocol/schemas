@@ -143,6 +143,10 @@
         "additionalProperties": false,
         "properties": {
           "framework_id": {
+            "kye_conformance_gap": {
+              "reason": "8 of 9 distinct example value(s) for `framework_id` are not KYE ids (e.g. `psd3`, `dora`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+              "declared_at": "2026-12-15"
+            },
             "type": "string"
           },
           "framework_label": {
@@ -157,6 +161,10 @@
             "minimum": 0
           },
           "evidence_pack_id": {
+            "kye_conformance_gap": {
+              "reason": "5 of 45 distinct example value(s) for `evidence_pack_id` are not KYE ids (e.g. `kye:evidence_pack:northbank:ep-2026-05-16-7f3c2~`, `kye:evidence_pack:northbank:ep-2025-11-04-22a8e~`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+              "declared_at": "2026-12-15"
+            },
             "type": "string"
           },
           "entity_class": {
@@ -276,6 +284,10 @@
           "description": "Detached signature over the canonicalised card payload (excluding the signature object itself)."
         },
         "key_id": {
+          "kye_conformance_gap": {
+            "reason": "9 of 31 distinct example value(s) for `key_id` are not KYE ids (e.g. `kid-meridian-2026-05`, `kid-kye-foundry-2026-06`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+            "declared_at": "2026-12-15"
+          },
           "type": "string"
         },
         "entity_class": {

@@ -24,6 +24,10 @@
       "pattern": "^kye:power:"
     },
     "holder_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "1 of 4 distinct example value(s) for `holder_entity_id` are not KYE ids (e.g. `holder_entity_id-sample`); the field's identifier kind is undecided until the examples are naturalised and the identifier-kind vocabulary types it.",
+        "declared_at": "2026-12-15"
+      },
       "type": "string"
     },
     "power_type": {
