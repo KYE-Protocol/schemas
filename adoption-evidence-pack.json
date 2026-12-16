@@ -21,10 +21,18 @@
       "const": "kye.adoption_evidence_pack.v1"
     },
     "evidence_pack_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `evidence-pack` and differs from the generated pattern kye.id_classes.v1#/$defs/evidence-pack; it is not replaced by the reference because that would change what the field accepts. Example evidence: 45 distinct `evidence_pack_id` value(s) under public/examples, 39 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:evidence-pack:"
     },
     "use_case_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `use-case` and differs from the generated pattern kye.id_classes.v1#/$defs/use-case; it is not replaced by the reference because that would change what the field accepts. Example evidence: 1 distinct `use_case_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:use-case:"
     },

@@ -20,6 +20,10 @@
       "const": "kye.ontology_mapping.v1"
     },
     "mapping_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `ontology` and differs from the generated pattern kye.id_classes.v1#/$defs/ontology; it is not replaced by the reference because that would change what the field accepts. Example evidence: 4 distinct `mapping_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:ontology:mapping:"
     },
@@ -33,6 +37,10 @@
       "type": "string"
     },
     "target_term_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `term` and differs from the generated pattern kye.id_classes.v1#/$defs/term; it is not replaced by the reference because that would change what the field accepts. Example evidence: 1 distinct `target_term_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:term:"
     },

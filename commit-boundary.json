@@ -22,6 +22,10 @@
       "const": "kye.commit_boundary.v1"
     },
     "commit_boundary_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `commit-boundary` and differs from the generated pattern kye.id_classes.v1#/$defs/commit-boundary; it is not replaced by the reference because that would change what the field accepts. Example evidence: 1 distinct `commit_boundary_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:commit-boundary:"
     },

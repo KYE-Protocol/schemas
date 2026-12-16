@@ -24,6 +24,10 @@
       "description": "Canonical schema discriminator. Every runtime emitter stamps it and every canonical example carries it; pinned with const so the envelope cannot claim a schema it is not."
     },
     "id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `evidence-pack` and differs from the generated pattern kye.id_classes.v1#/$defs/evidence-pack; it is not replaced by the reference because that would change what the field accepts. Example evidence: 757 distinct `id` value(s) under public/examples, 3 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:evidence-pack:[A-Za-z0-9._:-]+$",
       "description": "Stable URN of the evidence pack."
@@ -271,6 +275,10 @@
         ],
         "properties": {
           "memory_id": {
+            "kye_conformance_gap": {
+              "reason": "Inline pattern restates class `agent-memory` and differs from the generated pattern kye.id_classes.v1#/$defs/agent-memory; it is not replaced by the reference because that would change what the field accepts. Example evidence: 5 distinct `memory_id` value(s) under public/examples, 4 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+              "declared_at": "2026-12-16"
+            },
             "type": "string",
             "pattern": "^kye:agent-memory:[a-z0-9_-]+$",
             "description": "URN of the kye.agent_memory.v1 record relied upon."

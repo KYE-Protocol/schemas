@@ -19,14 +19,26 @@
       "const": "kye.meaning_drift_event.v1"
     },
     "meaning_drift_event_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `meaning-drift` and differs from the generated pattern kye.id_classes.v1#/$defs/meaning-drift; it is not replaced by the reference because that would change what the field accepts. Example evidence: 1 distinct `meaning_drift_event_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:meaning-drift:"
     },
     "meaning_continuity_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `meaning-continuity` and differs from the generated pattern kye.id_classes.v1#/$defs/meaning-continuity; it is not replaced by the reference because that would change what the field accepts. Example evidence: 1 distinct `meaning_continuity_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:meaning-continuity:"
     },
     "continuity_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `continuity` and differs from the generated pattern kye.id_classes.v1#/$defs/continuity; it is not replaced by the reference because that would change what the field accepts. Example evidence: 1 distinct `continuity_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:continuity:"
     },

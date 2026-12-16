@@ -213,6 +213,10 @@
       "description": "Absolute URI of the contract that governs THIS document \u2014 the contract for the COLLECTION, never the contract for one of its rows. THIS IS A DELIBERATE TIGHTENING, recorded so it is auditable rather than discovered: measured 2026-08-25, 160 registries declare a bare short form (kye.program.v1) and 40 declare the absolute URI. The URI is canonical because it is the form that RESOLVES \u2014 scripts/validate-schemas.js loads canonical schemas by declared $id, and the bare form needs a lookup convention to mean anything. The 160 are drift under this contract, not errors of the moment they were written."
     },
     "registry_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `registry` and differs from the generated pattern kye.id_classes.v1#/$defs/registry; it is not replaced by the reference because that would change what the field accepts. Example evidence: 64 distinct `registry_id` value(s) under public/examples, 61 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:registry:[a-z][a-z0-9:_-]*$",
       "description": "Canonical id of the registry. Unique across registries \u2014 a generic basename names nothing, so six registries once shared kye:registry:manifest."

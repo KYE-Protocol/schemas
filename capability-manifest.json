@@ -16,6 +16,10 @@
   "additionalProperties": false,
   "properties": {
     "capability_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `cap` and differs from the generated pattern kye.id_classes.v1#/$defs/cap; it is not replaced by the reference because that would change what the field accepts. Example evidence: 21 distinct `capability_id` value(s) under public/examples, 3 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:cap:.+"
     },
@@ -47,6 +51,10 @@
       "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[A-Za-z0-9.-]+)?$"
     },
     "owner_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `ent` and differs from the generated pattern kye.id_classes.v1#/$defs/ent; it is not replaced by the reference because that would change what the field accepts. Example evidence: 10 distinct `owner_entity_id` value(s) under public/examples, 4 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:ent:.+"
     },
@@ -86,6 +94,10 @@
       "description": "EU AI Act Title II classification when ai_system_id is bound."
     },
     "ai_system_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `ent` and differs from the generated pattern kye.id_classes.v1#/$defs/ent; it is not replaced by the reference because that would change what the field accepts. Example evidence: 1 distinct `ai_system_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:ent:.+"
     },
@@ -150,6 +162,10 @@
         "additionalProperties": false,
         "properties": {
           "capability_id": {
+            "kye_conformance_gap": {
+              "reason": "Inline pattern restates class `cap` and differs from the generated pattern kye.id_classes.v1#/$defs/cap; it is not replaced by the reference because that would change what the field accepts. Example evidence: 21 distinct `capability_id` value(s) under public/examples, 3 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+              "declared_at": "2026-12-16"
+            },
             "type": "string",
             "pattern": "^kye:cap:.+"
           },
@@ -171,10 +187,18 @@
       "additionalProperties": false,
       "properties": {
         "issuer_entity_id": {
+          "kye_conformance_gap": {
+            "reason": "Inline pattern restates class `ent` and differs from the generated pattern kye.id_classes.v1#/$defs/ent; it is not replaced by the reference because that would change what the field accepts. Example evidence: 7 distinct `issuer_entity_id` value(s) under public/examples, 6 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+            "declared_at": "2026-12-16"
+          },
           "type": "string",
           "pattern": "^kye:ent:.+"
         },
         "build_provenance_attestation_id": {
+          "kye_conformance_gap": {
+            "reason": "Inline pattern restates class `att` and differs from the generated pattern kye.id_classes.v1#/$defs/att; it is not replaced by the reference because that would change what the field accepts. Example evidence: 1 distinct `build_provenance_attestation_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+            "declared_at": "2026-12-16"
+          },
           "type": "string",
           "pattern": "^kye:att:.+"
         },

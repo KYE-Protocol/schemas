@@ -18,6 +18,10 @@
       ]
     },
     "binding_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `metadata-binding` and differs from the generated pattern kye.id_classes.v1#/$defs/metadata-binding; it is not replaced by the reference because that would change what the field accepts. Example evidence: 6 distinct `binding_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:metadata-binding:.+"
     },
@@ -26,6 +30,10 @@
       "description": "URN of the KYE object this metadata is bound to (entity, capability, resource, authority, audit event, payload artefact)."
     },
     "metadata_schema_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `metadata-schema` and differs from the generated pattern kye.id_classes.v1#/$defs/metadata-schema; it is not replaced by the reference because that would change what the field accepts. Example evidence: 2 distinct `metadata_schema_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:metadata-schema:.+",
       "description": "Optional reference to the KYEMetadataSchema constraining this binding."

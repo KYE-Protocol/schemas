@@ -24,6 +24,10 @@
       ]
     },
     "payload_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `payload` and differs from the generated pattern kye.id_classes.v1#/$defs/payload; it is not replaced by the reference because that would change what the field accepts. Example evidence: 2 distinct `payload_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:payload:.+",
       "description": "URN of this payload artefact."
@@ -74,10 +78,18 @@
       ]
     },
     "actor_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `ent` and differs from the generated pattern kye.id_classes.v1#/$defs/ent; it is not replaced by the reference because that would change what the field accepts. Example evidence: 24 distinct `actor_entity_id` value(s) under public/examples, 11 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:ent:.+|^kye:agent:.+"
     },
     "principal_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `ent` and differs from the generated pattern kye.id_classes.v1#/$defs/ent; it is not replaced by the reference because that would change what the field accepts. Example evidence: 19 distinct `principal_entity_id` value(s) under public/examples, 7 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:ent:.+|^kye:org:.+|^kye:user:.+"
     },

@@ -24,6 +24,10 @@
       ]
     },
     "badge_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `badge` and differs from the generated pattern kye.id_classes.v1#/$defs/badge; it is not replaced by the reference because that would change what the field accepts. Example evidence: 2 distinct `badge_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:badge:.+"
     },
@@ -48,6 +52,10 @@
       "type": "string"
     },
     "certification_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `cert` and differs from the generated pattern kye.id_classes.v1#/$defs/cert; it is not replaced by the reference because that would change what the field accepts. Example evidence: 5 distinct `certification_id` value(s) under public/examples, 3 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:cert:.+"
     },

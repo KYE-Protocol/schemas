@@ -14,22 +14,42 @@
   "additionalProperties": false,
   "properties": {
     "validation_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `val` and differs from the generated pattern kye.id_classes.v1#/$defs/val; it is not replaced by the reference because that would change what the field accepts. Example evidence: 1 distinct `validation_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:val:.+"
     },
     "subject_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `ent` and differs from the generated pattern kye.id_classes.v1#/$defs/ent; it is not replaced by the reference because that would change what the field accepts. Example evidence: 16 distinct `subject_entity_id` value(s) under public/examples, 8 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:ent:.+"
     },
     "actor_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `ent` and differs from the generated pattern kye.id_classes.v1#/$defs/ent; it is not replaced by the reference because that would change what the field accepts. Example evidence: 24 distinct `actor_entity_id` value(s) under public/examples, 11 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:ent:.+"
     },
     "policy_decision_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `pdc` and differs from the generated pattern kye.id_classes.v1#/$defs/pdc; it is not replaced by the reference because that would change what the field accepts. Example evidence: 3 distinct `policy_decision_id` value(s) under public/examples, 2 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:pdc:.+"
     },
     "correlation_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `cor` and differs from the generated pattern kye.id_classes.v1#/$defs/cor; it is not replaced by the reference because that would change what the field accepts. Example evidence: 6 distinct `correlation_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:cor:.+"
     },

@@ -20,6 +20,10 @@
       "const": "kye.semantic_assertion.v1"
     },
     "assertion_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `semantic` and differs from the generated pattern kye.id_classes.v1#/$defs/semantic; it is not replaced by the reference because that would change what the field accepts. Example evidence: 2 distinct `assertion_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:semantic:assertion:"
     },
@@ -60,6 +64,10 @@
         "additionalProperties": false,
         "properties": {
           "term_id": {
+            "kye_conformance_gap": {
+              "reason": "Inline pattern restates class `term` and differs from the generated pattern kye.id_classes.v1#/$defs/term; it is not replaced by the reference because that would change what the field accepts. Example evidence: 8 distinct `term_id` value(s) under public/examples, 6 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+              "declared_at": "2026-12-16"
+            },
             "type": "string",
             "pattern": "^kye:term:"
           },

@@ -20,6 +20,10 @@
       ]
     },
     "edge_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `edge` and differs from the generated pattern kye.id_classes.v1#/$defs/edge; it is not replaced by the reference because that would change what the field accepts. Example evidence: 9 distinct `edge_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:edge:.+"
     },
@@ -58,10 +62,18 @@
       ]
     },
     "source_node_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `node` and differs from the generated pattern kye.id_classes.v1#/$defs/node; it is not replaced by the reference because that would change what the field accepts. Example evidence: 2 distinct `source_node_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:node:.+"
     },
     "target_node_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `node` and differs from the generated pattern kye.id_classes.v1#/$defs/node; it is not replaced by the reference because that would change what the field accepts. Example evidence: 2 distinct `target_node_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:node:.+"
     },
