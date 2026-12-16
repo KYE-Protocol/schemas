@@ -21,10 +21,18 @@
       "const": "kye.ontology_relationship.v1"
     },
     "relationship_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `ontology` and differs from the generated pattern kye.id_classes.v1#/$defs/ontology; it is not replaced by the reference because that would change what the field accepts. Example evidence: 3 distinct `relationship_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:ontology:relationship:"
     },
     "subject_term_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `term` and differs from the generated pattern kye.id_classes.v1#/$defs/term; it is not replaced by the reference because that would change what the field accepts. Example evidence: 1 distinct `subject_term_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:term:"
     },
@@ -72,6 +80,10 @@
       ]
     },
     "object_term_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `term` and differs from the generated pattern kye.id_classes.v1#/$defs/term; it is not replaced by the reference because that would change what the field accepts. Example evidence: 1 distinct `object_term_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:term:"
     },

@@ -40,16 +40,28 @@
       "description": "Machine-readable, vocabulary-pinned reason code. See public/vocabulary/decision-codes.md."
     },
     "correlation_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `cor` and differs from the generated pattern kye.id_classes.v1#/$defs/cor; it is not replaced by the reference because that would change what the field accepts. Example evidence: 6 distinct `correlation_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "description": "KYE correlation URN tying this error to its trace.",
       "pattern": "^kye:cor:.+"
     },
     "policy_decision_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `pdc` and differs from the generated pattern kye.id_classes.v1#/$defs/pdc; it is not replaced by the reference because that would change what the field accepts. Example evidence: 3 distinct `policy_decision_id` value(s) under public/examples, 2 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "description": "KYE policy-decision URN, when this error is the result of a denied authorize call.",
       "pattern": "^kye:pdc:.+"
     },
     "audit_event_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `aud` and differs from the generated pattern kye.id_classes.v1#/$defs/aud; it is not replaced by the reference because that would change what the field accepts. Example evidence: 8 distinct `audit_event_id` value(s) under public/examples, 3 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "description": "KYE audit-event URN written for this error.",
       "pattern": "^kye:aud:.+"

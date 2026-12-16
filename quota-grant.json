@@ -6,10 +6,10 @@
   "type": "object",
   "required": ["quota_id", "principal_entity_id", "metric_name", "limit", "unit", "window", "state"],
   "properties": {
-    "quota_id":            { "type": "string", "pattern": "^kye:quota:[A-Za-z0-9_:.-]+$" },
+    "quota_id":            { "kye_conformance_gap": {"reason": "Inline pattern restates class `quota` and differs from the generated pattern kye.id_classes.v1#/$defs/quota; it is not replaced by the reference because that would change what the field accepts. Example evidence: 2 distinct `quota_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.", "declared_at": "2026-12-16"}, "type": "string", "pattern": "^kye:quota:[A-Za-z0-9_:.-]+$" },
     "schema_version":      { "const": "kye.quota_grant.v1" },
     "principal_entity_id": { "type": "string", "pattern": "^kye:[a-z][a-z0-9-]*:[A-Za-z0-9_.:-]+$" },
-    "authority_grant_id":  { "type": "string", "pattern": "^kye:authority:[A-Za-z0-9_.:-]+$", "description": "Optional: bind the quota to a specific authority grant. Cascade revocation invalidates the quota." },
+    "authority_grant_id":  { "kye_conformance_gap": {"reason": "Inline pattern restates class `authority` and differs from the generated pattern kye.id_classes.v1#/$defs/authority; it is not replaced by the reference because that would change what the field accepts. Example evidence: 3 distinct `authority_grant_id` value(s) under public/examples, 2 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.", "declared_at": "2026-12-16"}, "type": "string", "pattern": "^kye:authority:[A-Za-z0-9_.:-]+$", "description": "Optional: bind the quota to a specific authority grant. Cascade revocation invalidates the quota." },
     "metric_name":         { "type": "string" },
     "limit":               { "type": "number", "exclusiveMinimum": 0 },
     "unit":                { "type": "string", "enum": ["count", "byte", "second", "millisecond", "request", "decision", "pack"] },

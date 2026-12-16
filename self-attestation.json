@@ -24,6 +24,10 @@
       ]
     },
     "attestation_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `self-attestation` and differs from the generated pattern kye.id_classes.v1#/$defs/self-attestation; it is not replaced by the reference because that would change what the field accepts. Example evidence: 51 distinct `attestation_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:self-attestation:.+"
     },
@@ -109,6 +113,10 @@
           "type": "string"
         },
         "signed_by_credential_id": {
+          "kye_conformance_gap": {
+            "reason": "Inline pattern restates class `credential` and differs from the generated pattern kye.id_classes.v1#/$defs/credential; it is not replaced by the reference because that would change what the field accepts. Example evidence: 4 distinct `signed_by_credential_id` value(s) under public/examples, 3 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+            "declared_at": "2026-12-16"
+          },
           "type": "string",
           "pattern": "^kye:credential:[A-Za-z0-9._:-]+$"
         },

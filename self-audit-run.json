@@ -20,14 +20,26 @@
       ]
     },
     "self_audit_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `self-audit` and differs from the generated pattern kye.id_classes.v1#/$defs/self-audit; it is not replaced by the reference because that would change what the field accepts. Example evidence: 2 distinct `self_audit_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:self-audit:.+"
     },
     "implementation_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `implementation` and differs from the generated pattern kye.id_classes.v1#/$defs/implementation; it is not replaced by the reference because that would change what the field accepts. Example evidence: 2 distinct `implementation_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:implementation:[A-Za-z0-9._:-]+$"
     },
     "organisation_entity_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `org` and differs from the generated pattern kye.id_classes.v1#/$defs/org; it is not replaced by the reference because that would change what the field accepts. Example evidence: 2 distinct `organisation_entity_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:org:[A-Za-z0-9._:-]+$"
     },

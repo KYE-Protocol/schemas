@@ -95,6 +95,10 @@
       "description": "Decision context the rules read (amount, jurisdiction, …). `units_by_metric` declares what the action would consume, keyed by quota metric_name, for the PDP's consumption stage."
     },
     "purpose_class_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `purpose-class` and differs from the generated pattern kye.id_classes.v1#/$defs/purpose-class; it is not replaced by the reference because that would change what the field accepts. Example evidence: 6 distinct `purpose_class_id` value(s) under public/examples, 5 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "description": "Purpose class the action is claimed under. Checked by the PDP's purpose stage against the purpose classes the tenant's active policy set declares; a class the policy set does not declare is refused (purpose_class_not_found).",
       "pattern": "^kye:purpose-class:[A-Za-z0-9][A-Za-z0-9._:-]*$"

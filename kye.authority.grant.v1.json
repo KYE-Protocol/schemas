@@ -24,6 +24,10 @@
       "description": "The instance names its contract (\u00a743 \u00b7 \u00a70.18 contract-first at t=0). Carried INSIDE the signed payload of an issued record so a verifier that reconstructs record-minus-signature still verifies."
     },
     "id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `authority` and differs from the generated pattern kye.id_classes.v1#/$defs/authority; it is not replaced by the reference because that would change what the field accepts. Example evidence: 757 distinct `id` value(s) under public/examples, 3 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:authority:[A-Za-z0-9._:-]+$",
       "description": "Stable URN of the authority grant."
@@ -118,6 +122,10 @@
         ],
         "properties": {
           "grant_id": {
+            "kye_conformance_gap": {
+              "reason": "Inline pattern restates class `authority` and differs from the generated pattern kye.id_classes.v1#/$defs/authority; it is not replaced by the reference because that would change what the field accepts. Example evidence: 19 distinct `grant_id` value(s) under public/examples, 8 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+              "declared_at": "2026-12-16"
+            },
             "type": "string",
             "pattern": "^kye:authority:[A-Za-z0-9._:-]+$",
             "description": "URN of the upstream authority grant."

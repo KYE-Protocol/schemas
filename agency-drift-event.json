@@ -21,6 +21,10 @@
       "const": "kye.agency_drift_event.v1"
     },
     "drift_event_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `drift` and differs from the generated pattern kye.id_classes.v1#/$defs/drift; it is not replaced by the reference because that would change what the field accepts. Example evidence: 5 distinct `drift_event_id` value(s) under public/examples, 2 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:drift:"
     },

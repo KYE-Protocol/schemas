@@ -22,11 +22,19 @@
       ]
     },
     "taxonomy_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `taxonomy` and differs from the generated pattern kye.id_classes.v1#/$defs/taxonomy; it is not replaced by the reference because that would change what the field accepts. Example evidence: 5 distinct `taxonomy_id` value(s) under public/examples, 4 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:taxonomy:.+",
       "description": "URN of the parent taxonomy (e.g. kye:taxonomy:capability_type)."
     },
     "term_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `term` and differs from the generated pattern kye.id_classes.v1#/$defs/term; it is not replaced by the reference because that would change what the field accepts. Example evidence: 8 distinct `term_id` value(s) under public/examples, 6 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:term:.+",
       "description": "URN of this term."

@@ -21,10 +21,18 @@
       "const": "kye.admissibility_decision.v1"
     },
     "admissibility_decision_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `admissibility-decision` and differs from the generated pattern kye.id_classes.v1#/$defs/admissibility-decision; it is not replaced by the reference because that would change what the field accepts. Example evidence: 1 distinct `admissibility_decision_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:admissibility-decision:"
     },
     "proposed_action_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `proposed-action` and differs from the generated pattern kye.id_classes.v1#/$defs/proposed-action; it is not replaced by the reference because that would change what the field accepts. Example evidence: 2 distinct `proposed_action_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:proposed-action:"
     },

@@ -23,6 +23,10 @@
       ]
     },
     "card_id": {
+      "kye_conformance_gap": {
+        "reason": "Inline pattern restates class `card` and differs from the generated pattern kye.id_classes.v1#/$defs/card; it is not replaced by the reference because that would change what the field accepts. Example evidence: 4 distinct `card_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+        "declared_at": "2026-12-16"
+      },
       "type": "string",
       "pattern": "^kye:card:.+"
     },
@@ -79,6 +83,10 @@
       "additionalProperties": false,
       "properties": {
         "entity_id": {
+          "kye_conformance_gap": {
+            "reason": "Inline pattern restates class `trust` and differs from the generated pattern kye.id_classes.v1#/$defs/trust; it is not replaced by the reference because that would change what the field accepts. Example evidence: 34 distinct `entity_id` value(s) under public/examples, 1 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+            "declared_at": "2026-12-16"
+          },
           "type": "string",
           "pattern": "^kye:trust:.+"
         },
@@ -254,6 +262,10 @@
           "description": "Human-readable run summary, e.g. '38 / 38 fixtures pass'"
         },
         "certification_id": {
+          "kye_conformance_gap": {
+            "reason": "Inline pattern restates class `cert` and differs from the generated pattern kye.id_classes.v1#/$defs/cert; it is not replaced by the reference because that would change what the field accepts. Example evidence: 5 distinct `certification_id` value(s) under public/examples, 3 accepted by the generated pattern; the reference replaces the inline pattern once its writers are shown to emit ids the generated pattern accepts.",
+            "declared_at": "2026-12-16"
+          },
           "type": "string",
           "pattern": "^kye:cert:.+"
         },
