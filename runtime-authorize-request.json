@@ -110,7 +110,7 @@
     },
     "policy_set_id": {
       "type": "string",
-      "description": "Pin the decision to one of the tenant's policy sets. Absent: the tenant's most recently created, unrevoked policy set.",
+      "description": "The policy set the caller expects to be judged by. The decision is always made under the tenant's policy set in force; naming any other is refused with 409 policy_set_not_current.",
       "pattern": "^kye:(?:policy-set|pol):[A-Za-z0-9][A-Za-z0-9._:-]*$"
     },
     "request_id": {
